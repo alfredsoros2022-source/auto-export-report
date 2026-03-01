@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>美以伊冲突对全球经济及中国汽车出口影响分析报告</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #1a1a1a;
+            border-bottom: 3px solid #c0392b;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+        h2 {
+            color: #2c3e50;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+            margin: 30px 0 20px;
+            font-size: 22px;
+        }
+        h3 {
+            color: #34495e;
+            margin: 25px 0 15px;
+            font-size: 18px;
+        }
+        h4 {
+            color: #7f8c8d;
+            margin: 20px 0 10px;
+            font-size: 16px;
+        }
+        .meta-info {
+            background: #ecf0f1;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+            border-left: 4px solid #3498db;
+        }
+        .meta-info p {
+            margin: 5px 0;
+        }
+        .warning {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 5px 5px 0;
+        }
+        .danger {
+            background: #f8d7da;
+            border-left: 4px solid #dc3545;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 5px 5px 0;
+        }
+        .success {
+            background: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 5px 5px 0;
+        }
+        .info {
+            background: #d1ecf1;
+            border-left: 4px solid #17a2b8;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 5px 5px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 14px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background: #34495e;
+            color: white;
+            font-weight: 600;
+        }
+        tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+        tr:hover {
+            background: #e9ecef;
+        }
+        .risk-high {
+            background: #f8d7da !important;
+            color: #721c24;
+            font-weight: bold;
+        }
+        .risk-medium {
+            background: #fff3cd !important;
+            color: #856404;
+            font-weight: bold;
+        }
+        .risk-low {
+            background: #d4edda !important;
+            color: #155724;
+            font-weight: bold;
+        }
+        ul, ol {
+            margin-left: 25px;
+            margin-bottom: 15px;
+        }
+        li {
+            margin: 8px 0;
+        }
+        .code-block {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 20px;
+            border-radius: 5px;
+            font-family: "Courier New", Courier, monospace;
+            font-size: 13px;
+            overflow-x: auto;
+            margin: 20px 0;
+            line-height: 1.6;
+        }
+        .checkbox-list {
+            list-style: none;
+            margin-left: 0;
+        }
+        .checkbox-list li {
+            padding: 8px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+        .checkbox-list li:before {
+            content: "☐";
+            position: absolute;
+            left: 0;
+            font-size: 18px;
+        }
+        .summary-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+        .summary-box h3 {
+            color: white;
+            margin-top: 0;
+        }
+        .emoji {
+            font-size: 20px;
+            margin-right: 5px;
+        }
+        .toc {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .toc ul {
+            margin-left: 20px;
+        }
+        .toc a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        .toc a:hover {
+            text-decoration: underline;
+        }
+        .print-btn {
+            background: #3498db;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 20px 0;
+        }
+        .print-btn:hover {
+            background: #2980b9;
+        }
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                padding: 20px;
+            }
+            .print-btn {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <button class="print-btn" onclick="window.print()">🖨️ 打印/保存为 PDF</button>
+        
+        <h1>🌍 美以伊冲突对全球经济及中国汽车出口影响分析报告</h1>
+        
+        <div class="meta-info">
+            <p><strong>📅 报告日期：</strong>2026 年 3 月 1 日</p>
+            <p><strong>👤 客户类型：</strong>中国汽车出口商（约旦及非洲市场）</p>
+            <p><strong>🔒 保密级别：</strong>内部机密</p>
+            <p><strong>📍 主要市场：</strong>约旦、非洲各国</p>
+        </div>
+
+        <div class="toc">
+            <h3>📑 目录</h3>
+            <ul>
+                <li><a href="#executive-summary">一、执行摘要</a></li>
+                <li><a href="#conflict-status">二、冲突现状与升级路径</a></li>
+                <li><a href="#market-risk">三、目标市场风险评估</a></li>
+                <li><a href="#impact-analysis">四、对汽车出口的具体影响</a></li>
+                <li><a href="#strategy">五、应对策略与方案</a></li>
+                <li><a href="#action-list">六、具体行动清单</a></li>
+                <li><a href="#monitoring">七、关键监测指标</a></li>
+                <li><a href="#financial">八、财务影响测算</a></li>
+                <li><a href="#resources">九、联系方式与资源</a></li>
+                <li><a href="#summary">十、总结与建议</a></li>
+            </ul>
+        </div>
+
+        <h2 id="executive-summary">一、执行摘要</h2>
+        <div class="summary-box">
+            <h3>🎯 核心结论</h3>
+            <ul>
+                <li>⚠️ <strong>约旦属于中高风险市场</strong>，需调整付款条件</li>
+                <li>✅ <strong>非洲大部分国家属于低风险市场</strong>，可加大投入</li>
+                <li>📈 <strong>运输成本预计短期上涨 15-25%</strong>，中期可能上涨 30-50%</li>
+                <li>💡 <strong>建议立即建立物流应急预案和区域中转仓</strong></li>
+            </ul>
+        </div>
+
+        <h2 id="conflict-status">二、冲突现状与升级路径</h2>
+        
+        <h3>2.1 当前局势</h3>
+        <table>
+            <tr>
+                <th>维度</th>
+                <th>现状</th>
+                <th>升级风险</th>
+            </tr>
+            <tr>
+                <td><strong>军事</strong></td>
+                <td>以色列空袭伊朗核设施/军事目标</td>
+                <td>伊朗封锁霍尔木兹海峡</td>
+            </tr>
+            <tr>
+                <td><strong>经济</strong></td>
+                <td>油价波动、航运保险费用上涨</td>
+                <td>原油供应中断、航运中断</td>
+            </tr>
+            <tr>
+                <td><strong>政治</strong></td>
+                <td>美国支持以色列，伊朗代理人反击</td>
+                <td>地区全面战争、大国介入</td>
+            </tr>
+        </table>
+
+        <h3>2.2 最坏情景推演</h3>
+        <div class="code-block">
+伊朗封锁霍尔木兹海峡 
+→ 全球 20% 石油供应中断 
+→ 油价飙升至$150-200/桶 
+→ 全球航运成本暴涨 3-5 倍 
+→ 中东/非洲航线保险费用翻倍 
+→ 港口作业效率下降 30-50%
+        </div>
+
+        <h2 id="market-risk">三、目标市场风险评估</h2>
+
+        <h3>3.1 约旦市场评估</h3>
+        <div class="warning">
+            <strong>🟠 综合风险等级：中高风险</strong> - 建议谨慎接单，提高预付款比例
+        </div>
+        <table>
+            <tr>
+                <th>评估维度</th>
+                <th>风险等级</th>
+                <th>说明</th>
+            </tr>
+            <tr>
+                <td>地缘风险</td>
+                <td class="risk-high">🔴 高</td>
+                <td>邻国叙利亚、伊拉克为战区</td>
+            </tr>
+            <tr>
+                <td>港口风险</td>
+                <td class="risk-medium">🟡 中</td>
+                <td>亚喀巴港相对稳定，但依赖红海航线</td>
+            </tr>
+            <tr>
+                <td>支付风险</td>
+                <td class="risk-medium">🟡 中</td>
+                <td>约旦第纳尔与美元挂钩，受制裁影响较小</td>
+            </tr>
+            <tr>
+                <td>需求风险</td>
+                <td class="risk-low">🟢 低</td>
+                <td>汽车进口需求稳定</td>
+            </tr>
+        </table>
+
+        <h3>3.2 非洲市场评估</h3>
+        <table>
+            <tr>
+                <th>区域</th>
+                <th>风险等级</th>
+                <th>主要国家</th>
+                <th>建议</th>
+            </tr>
+            <tr>
+                <td>北非</td>
+                <td class="risk-medium">🟡 中</td>
+                <td>埃及、摩洛哥、阿尔及利亚</td>
+                <td>正常接单，注意苏伊士运河风险</td>
+            </tr>
+            <tr>
+                <td>西非</td>
+                <td class="risk-low">🟢 低</td>
+                <td>尼日利亚、加纳、科特迪瓦</td>
+                <td><strong>重点扩张市场</strong></td>
+            </tr>
+            <tr>
+                <td>东非</td>
+                <td class="risk-low">🟢 低</td>
+                <td>肯尼亚、坦桑尼亚、乌干达</td>
+                <td><strong>重点扩张市场</strong></td>
+            </tr>
+            <tr>
+                <td>南部非洲</td>
+                <td class="risk-low">🟢 低</td>
+                <td>南非、赞比亚、津巴布韦</td>
+                <td><strong>重点扩张市场</strong></td>
+            </tr>
+            <tr>
+                <td>中非</td>
+                <td class="risk-medium">🟡 中</td>
+                <td>刚果 (金)、喀麦隆</td>
+                <td>谨慎接单</td>
+            </tr>
+        </table>
+
+        <h2 id="impact-analysis">四、对汽车出口的具体影响</h2>
+
+        <h3>4.1 成本影响预测</h3>
+        <table>
+            <tr>
+                <th>影响维度</th>
+                <th>短期 (1-3 月)</th>
+                <th>中期 (3-12 月)</th>
+                <th>长期 (1 年+)</th>
+            </tr>
+            <tr>
+                <td>运输成本</td>
+                <td class="risk-medium">+15-25%</td>
+                <td class="risk-high">+30-50%</td>
+                <td class="risk-high">+50-100%</td>
+            </tr>
+            <tr>
+                <td>保险费用</td>
+                <td class="risk-medium">+20-30%</td>
+                <td class="risk-high">+50-80%</td>
+                <td class="risk-high">+100-200%</td>
+            </tr>
+            <tr>
+                <td>交付周期</td>
+                <td class="risk-medium">+7-14 天</td>
+                <td class="risk-medium">+14-30 天</td>
+                <td class="risk-high">+30-60 天</td>
+            </tr>
+            <tr>
+                <td>客户付款</td>
+                <td class="risk-medium">延迟 15-30 天</td>
+                <td class="risk-high">延迟 30-60 天</td>
+                <td class="risk-high">违约风险↑</td>
+            </tr>
+            <tr>
+                <td>市场需求</td>
+                <td class="risk-low">基本稳定</td>
+                <td class="risk-medium">下降 10-20%</td>
+                <td class="risk-high">下降 20-40%</td>
+            </tr>
+        </table>
+
+        <h3>4.2 航线影响分析</h3>
+        <div class="info">
+            <strong>🚢 约旦航线（经亚喀巴港）：</strong><br>
+            依赖红海航线，受胡塞武装袭击风险影响<br>
+            <strong>建议：</strong>绕道好望角或经以色列海法港转运
+        </div>
+        <div class="success">
+            <strong>🚢 非洲航线：</strong><br>
+            西非：基本不受影响<br>
+            东非：经红海航线，建议绕道好望角<br>
+            北非：经苏伊士运河，存在中断风险<br>
+            南非：基本不受影响
+        </div>
+
+        <h2 id="strategy">五、应对策略与方案</h2>
+
+        <h3>5.1 短期应急策略（1-3 个月）</h3>
+
+        <h4>A. 物流多元化</h4>
+        <div class="info">
+            <strong>方案 A：绕道好望角</strong><br>
+            • 避开苏伊士运河/红海风险区<br>
+            • 成本增加 20-30%，时间增加 10-14 天<br>
+            • 适合：西非、南非、东非航线
+        </div>
+        <div class="info">
+            <strong>方案 B：多港口分散</strong><br>
+            • 约旦：考虑经以色列海法港或塞浦路斯转运<br>
+            • 非洲：分散至多个港口，避免单一依赖
+        </div>
+        <div class="info">
+            <strong>方案 C：建立中转仓</strong><br>
+            • 迪拜（中东中转）<br>
+            • 摩洛哥丹吉尔（北非中转）<br>
+            • 肯尼亚蒙巴萨（东非中转）
+        </div>
+
+        <h4>B. 金融风险控制</h4>
+        <table>
+            <tr>
+                <th>市场</th>
+                <th>原预付款</th>
+                <th>建议预付款</th>
+                <th>付款方式</th>
+            </tr>
+            <tr>
+                <td>约旦</td>
+                <td>30%</td>
+                <td class="risk-high">50-70%</td>
+                <td>L/C 不可撤销信用证</td>
+            </tr>
+            <tr>
+                <td>非洲低风险国家</td>
+                <td>30%</td>
+                <td class="risk-medium">40-50%</td>
+                <td>L/C 或 T/T</td>
+            </tr>
+            <tr>
+                <td>非洲高风险国家</td>
+                <td>30%</td>
+                <td class="risk-high">70-100%</td>
+                <td>100% T/T 发货前</td>
+            </tr>
+        </table>
+
+        <h4>C. 价格调整机制</h4>
+        <div class="code-block">
+建立运费联动定价：
+基础价格 + (运费波动×50%) + (保险波动×30%)
+
+报价有效期缩短至 7-14 天（原 30 天）
+        </div>
+
+        <h3>5.2 中期调整策略（3-12 个月）</h3>
+
+        <h4>A. 市场结构调整</h4>
+        <table>
+            <tr>
+                <th>市场</th>
+                <th>当前占比</th>
+                <th>目标占比</th>
+                <th>策略</th>
+            </tr>
+            <tr>
+                <td>约旦</td>
+                <td>40%</td>
+                <td class="risk-high">20%</td>
+                <td>缩减</td>
+            </tr>
+            <tr>
+                <td>北非</td>
+                <td>20%</td>
+                <td>25%</td>
+                <td>稳定</td>
+            </tr>
+            <tr>
+                <td>西非</td>
+                <td>15%</td>
+                <td class="risk-low">25%</td>
+                <td><strong>重点扩张</strong></td>
+            </tr>
+            <tr>
+                <td>东非</td>
+                <td>15%</td>
+                <td class="risk-low">20%</td>
+                <td><strong>重点扩张</strong></td>
+            </tr>
+            <tr>
+                <td>南非</td>
+                <td>10%</td>
+                <td>10%</td>
+                <td>稳定</td>
+            </tr>
+        </table>
+
+        <h3>5.3 长期战略布局（1-3 年）</h3>
+        <div class="success">
+            <strong>🏢 区域总部建设</strong><br>
+            • 迪拜 - 中东总部（政治中立、金融发达）<br>
+            • 摩洛哥丹吉尔 - 非洲总部（靠近欧洲、关税优惠）<br>
+            • 肯尼亚内罗毕 - 东非总部（区域枢纽）
+        </div>
+
+        <h2 id="action-list">六、具体行动清单</h2>
+
+        <h3>6.1 本周内完成</h3>
+        <ul class="checkbox-list">
+            <li>梳理现有约旦订单，评估风险等级</li>
+            <li>联系货代公司，确认最新运费和保险费用</li>
+            <li>与约旦客户沟通，调整付款条件至 50-70% 预付款</li>
+            <li>投保出口信用保险（Sinosure）</li>
+            <li>建立非洲低风险市场客户清单</li>
+        </ul>
+
+        <h3>6.2 本月内完成</h3>
+        <ul class="checkbox-list">
+            <li>建立物流应急预案（至少 2 条备选路线）</li>
+            <li>调整市场策略，缩减约旦市场投入</li>
+            <li>考察中转仓选址（迪拜/摩洛哥/肯尼亚）</li>
+            <li>建立价格调整机制（与油价/运费挂钩）</li>
+            <li>开发 2-3 个西非/东非新客户</li>
+        </ul>
+
+        <h3>6.3 本季度内完成</h3>
+        <ul class="checkbox-list">
+            <li>建立区域中转仓（建议首选摩洛哥丹吉尔）</li>
+            <li>西非/东非新市场销售额占比提升至 30%</li>
+            <li>建立本地经销商网络（至少 5 家）</li>
+            <li>评估本地化组装可行性</li>
+        </ul>
+
+        <h2 id="monitoring">七、关键监测指标</h2>
+
+        <h3>7.1 每周监测</h3>
+        <table>
+            <tr>
+                <th>指标</th>
+                <th>预警线</th>
+                <th>应对措施</th>
+            </tr>
+            <tr>
+                <td>布伦特原油价格</td>
+                <td class="risk-high">&gt;$100/桶</td>
+                <td>启动运费调整机制</td>
+            </tr>
+            <tr>
+                <td>霍尔木兹海峡通航</td>
+                <td class="risk-high">中断&gt;3 天</td>
+                <td>启动备用航线</td>
+            </tr>
+            <tr>
+                <td>战争险保险费率</td>
+                <td class="risk-medium">&gt;0.5%</td>
+                <td>提高产品定价</td>
+            </tr>
+            <tr>
+                <td>美元兑人民币</td>
+                <td class="risk-medium">&gt;7.5</td>
+                <td>推动人民币结算</td>
+            </tr>
+            <tr>
+                <td>红海航运中断</td>
+                <td class="risk-high">持续&gt;7 天</td>
+                <td>全部绕道好望角</td>
+            </tr>
+        </table>
+
+        <h3>7.2 每月监测</h3>
+        <table>
+            <tr>
+                <th>指标</th>
+                <th>预警线</th>
+                <th>应对措施</th>
+            </tr>
+            <tr>
+                <td>约旦客户付款延迟率</td>
+                <td class="risk-high">&gt;20%</td>
+                <td>收紧信用政策</td>
+            </tr>
+            <tr>
+                <td>订单取消率</td>
+                <td class="risk-high">&gt;15%</td>
+                <td>调整市场策略</td>
+            </tr>
+            <tr>
+                <td>运输成本占比</td>
+                <td class="risk-medium">&gt;25%</td>
+                <td>优化物流方案</td>
+            </tr>
+            <tr>
+                <td>非洲市场销售额占比</td>
+                <td class="risk-medium">&lt;40%</td>
+                <td>加大市场开发</td>
+            </tr>
+        </table>
+
+        <h2 id="financial">八、财务影响测算</h2>
+
+        <h3>8.1 成本增加测算</h3>
+        <p><strong>假设年出口额：$5000 万美元</strong></p>
+        <table>
+            <tr>
+                <th>成本项目</th>
+                <th>当前</th>
+                <th>短期 (+20%)</th>
+                <th>中期 (+40%)</th>
+            </tr>
+            <tr>
+                <td>运输成本</td>
+                <td>$500 万</td>
+                <td>$600 万</td>
+                <td>$700 万</td>
+            </tr>
+            <tr>
+                <td>保险费用</td>
+                <td>$50 万</td>
+                <td>$65 万</td>
+                <td>$90 万</td>
+            </tr>
+            <tr>
+                <td>资金成本</td>
+                <td>$100 万</td>
+                <td>$120 万</td>
+                <td>$150 万</td>
+            </tr>
+            <tr>
+                <td><strong>合计</strong></td>
+                <td><strong>$650 万</strong></td>
+                <td><strong>$785 万</strong></td>
+                <td><strong>$940 万</strong></td>
+            </tr>
+        </table>
+
+        <h3>8.2 利润保护方案</h3>
+        <div class="info">
+            <strong>方案 A：价格传导</strong><br>
+            • 产品提价 15-20%<br>
+            • 可覆盖约 70% 成本增加<br>
+            • 风险：可能损失部分价格敏感客户
+        </div>
+        <div class="info">
+            <strong>方案 B：成本优化</strong><br>
+            • 物流优化节省 10%<br>
+            • 采购成本优化 5%<br>
+            • 可覆盖约 30% 成本增加
+        </div>
+        <div class="info">
+            <strong>方案 C：市场调整</strong><br>
+            • 增加高利润市场占比<br>
+            • 减少低风险市场投入<br>
+            • 可提升整体利润率 5-10%
+        </div>
+        <div class="success">
+            <strong>✅ 推荐：组合方案 A+B+C</strong>
+        </div>
+
+        <h2 id="resources">九、联系方式与资源</h2>
+
+        <h3>9.1 政府资源</h3>
+        <table>
+            <tr>
+                <th>机构</th>
+                <th>联系方式</th>
+                <th>服务内容</th>
+            </tr>
+            <tr>
+                <td>中国出口信用保险公司</td>
+                <td>95188</td>
+                <td>出口信用保险</td>
+            </tr>
+            <tr>
+                <td>商务部外贸司</td>
+                <td>010-65197419</td>
+                <td>外贸政策咨询</td>
+            </tr>
+            <tr>
+                <td>贸促会</td>
+                <td>010-88075000</td>
+                <td>商事证明、仲裁</td>
+            </tr>
+        </table>
+
+        <h3>9.2 物流资源</h3>
+        <table>
+            <tr>
+                <th>类型</th>
+                <th>推荐公司</th>
+                <th>备注</th>
+            </tr>
+            <tr>
+                <td>船公司</td>
+                <td>中远海运、马士基、达飞</td>
+                <td>询价对比</td>
+            </tr>
+            <tr>
+                <td>货代</td>
+                <td>中外运、中菲行</td>
+                <td>多方案对比</td>
+            </tr>
+            <tr>
+                <td>保险</td>
+                <td>人保财险、平安产险</td>
+                <td>战争险</td>
+            </tr>
+        </table>
+
+        <h2 id="summary">十、总结与建议</h2>
+
+        <div class="summary-box">
+            <h3>🎯 核心原则</h3>
+            <ol>
+                <li><strong>现金为王：</strong>提高预付款，降低赊销风险</li>
+                <li><strong>分散风险：</strong>市场、物流、支付多渠道</li>
+                <li><strong>灵活应变：</strong>建立快速响应机制</li>
+                <li><strong>长期思维：</strong>危机中找机会，布局未来</li>
+            </ol>
+        </div>
+
+        <h3>10.1 约旦市场建议</h3>
+        <div class="warning">
+            <strong>⚠️ 风险等级：中高风险</strong><br><br>
+            <strong>✅ 建议：</strong><br>
+            • 维持现有优质客户，谨慎开发新客户<br>
+            • 预付款比例提升至 50-70%<br>
+            • 考虑经以色列或塞浦路斯转运<br>
+            • 投保出口信用保险<br><br>
+            <strong>❌ 避免：</strong><br>
+            • 大额赊销订单<br>
+            • 单一物流渠道依赖<br>
+            • 长期固定价格合同
+        </div>
+
+        <h3>10.2 非洲市场建议</h3>
+        <div class="success">
+            <strong>✅ 重点扩张市场：</strong><br>
+            • 西非：尼日利亚、加纳、科特迪瓦<br>
+            • 东非：肯尼亚、坦桑尼亚<br>
+            • 南部非洲：南非<br><br>
+            <strong>💡 机会：</strong><br>
+            • 竞争对手退出留下的市场空间<br>
+            • 本地化生产的关税优势<br>
+            • 新能源车型的差异化竞争
+        </div>
+
+        <h3>10.3 最大机会与风险</h3>
+        <div class="success">
+            <strong>🎯 最大机会：</strong><br>
+            ✅ 竞争对手退出 → 市场份额提升<br>
+            ✅ 本地化生产 → 关税优势 + 成本优化<br>
+            ✅ 新能源转型 → 差异化竞争机会<br>
+            ✅ 非洲市场 → 人口红利 + 经济增长
+        </div>
+        <div class="danger">
+            <strong>⚠️ 最大风险：</strong><br>
+            ❌ 过度依赖约旦单一市场<br>
+            ❌ 赊销比例过高导致坏账<br>
+            ❌ 物流单一导致交付中断<br>
+            ❌ 忽视政治风险导致资产损失
+        </div>
+
+        <hr style="margin: 40px 0; border: none; border-top: 2px solid #ddd;">
+
+        <div class="meta-info">
+            <p><strong>报告编制：</strong>AI 战略顾问</p>
+            <p><strong>下次更新：</strong>2026 年 3 月 15 日或重大事件发生后</p>
+            <p><strong>免责声明：</strong>本报告基于公开信息分析，仅供参考，不构成投资建议。具体决策请结合实际情况咨询专业人士。</p>
+        </div>
+    </div>
+
+    <script>
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
